@@ -83,6 +83,10 @@ The SVG plate expresses the law as geometry. These photographic plates express i
 
 ### The seven failure modes: learn from the rejected version
 
+![F2–F7 failure-mode atlas: each pair shows the failed composition on the left and the correction on the right](../docs/images/failure-plates/f2-f7-failure-atlas.jpg)
+
+**Reading the atlas:** F2 Curtain, F3 Doorway, F4 Barrier, F5 Cave Mouth, F6 Lawn, and F7 Debris Storm. Read each pair from left to right: identify the obstruction or false visual promise first, then compare the correction. The individual tests and explanations follow below.
+
 The failure side is not a straw man. Each example is a plausible mistake that can look attractive in an isolated asset preview. It fails when placed over the gameplay scene.
 
 #### F1 — Canopy Closure (Type 1)
