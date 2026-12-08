@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="420" viewBox="0 0 1400 420">
+  <title>Lewis Seals Publishing L3C</title>
+  <defs>
+    <style>
+      .t { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
+      .wm { font-size: 58px; font-weight: 800; letter-spacing: 7px; fill: #dfe4e6; }
+      .l3c { font-size: 24px; font-weight: 700; letter-spacing: 5px; fill: #dfe4e6; }
+      .tag { font-size: 22px; font-weight: 400; letter-spacing: 5px; fill: #8a969c; }
+      .ser { font-size: 17px; font-weight: 700; letter-spacing: 4px; fill: #8a969c; }
+    </style>
+  </defs>
+  <rect width="1400" height="420" rx="44" fill="#14171a"/>
+  <rect x="14" y="14" width="1372" height="392" rx="34" fill="none" stroke="#2b3236" stroke-width="2"/>
+  <!-- mark: a decaying pixel waveform. Mass at the left edge, the right left quiet. -->
+  <g>
+    <rect x="72" y="336" width="22" height="22" rx="4" fill="#dfe4e6"/>
+    <rect x="72" y="308" width="22" height="22" rx="4" fill="#dfe4e6"/>
+    <rect x="72" y="280" width="22" height="22" rx="4" fill="#dfe4e6"/>
+    <rect x="72" y="252" width="22" height="22" rx="4" fill="#dfe4e6"/>
+    <rect x="72" y="224" width="22" height="22" rx="4" fill="#dfe4e6"/>
+    <rect x="72" y="196" width="22" height="22" rx="4" fill="#dfe4e6"/>
+    <rect x="72" y="168" width="22" height="22" rx="4" fill="#dfe4e6"/>
+    <rect x="100" y="336" width="22" height="22" rx="4" fill="#a7b3b8"/>
+    <rect x="100" y="308" width="22" height="22" rx="4" fill="#a7b3b8"/>
+    <rect x="100" y="280" width="22" height="22" rx="4" fill="#a7b3b8"/>
+    <rect x="100" y="252" width="22" height="22" rx="4" fill="#a7b3b8"/>
+    <rect x="100" y="224" width="22" height="22" rx="4" fill="#a7b3b8"/>
+    <rect x="128" y="336" width="22" height="22" rx="4" fill="#a7b3b8"/>
+    <rect x="128" y="308" width="22" height="22" rx="4" fill="#a7b3b8"/>
+    <rect x="128" y="280" width="22" height="22" rx="4" fill="#a7b3b8"/>
+    <rect x="156" y="336" width="22" height="22" rx="4" fill="#8a969c"/>
+    <rect x="156" y="308" width="22" height="22" rx="4" fill="#8a969c"/>
+    <rect x="184" y="336" width="22" height="22" rx="4" fill="#8a969c"/>
+    <rect x="184" y="308" width="22" height="22" rx="4" fill="#8a969c"/>
+    <rect x="212" y="336" width="22" height="22" rx="4" fill="#8a969c"/>
+    <rect x="240" y="336" width="22" height="22" rx="4" fill="#5c6e52"/>
+    <rect x="268" y="336" width="22" height="22" rx="4" fill="#5c6e52"/>
+  </g>
+  <text x="400" y="196" class="t wm">LEWIS SEALS</text>
+  <text x="400" y="264" class="t wm">PUBLISHING</text>
+  <rect x="1090" y="222" width="104" height="52" rx="26" fill="none" stroke="#5c6e52" stroke-width="2"/>
+  <text x="1142" y="257" text-anchor="middle" class="t l3c">L3C</text>
+  <text x="400" y="326" class="t tag">TECHNICAL TEACHING IMPRINT</text>
+  <text x="400" y="364" class="t ser">PIXEL DSP  ·  AIRWINDOWS CLASSROOM</text>
+</svg>

@@ -28,6 +28,7 @@
       .by2 { font-size: 19px; font-weight: 400; letter-spacing: 2.2px; fill: #8a969c; }
       .bdg { font-size: 17px; font-weight: 700; letter-spacing: 3.4px; fill: #dfe4e6; }
       .imp { font-size: 21px; font-weight: 700; letter-spacing: 8px; fill: #8a969c; }
+      .pub { font-size: 15px; font-weight: 600; letter-spacing: 4px; fill: #6f7b80; }
     </style>
   </defs>
 
@@ -81,5 +82,6 @@
 
     <!-- imprint, bottom-right -->
     <text x="1430" y="2200" text-anchor="end" class="t imp">PIXEL DSP</text>
+    <text x="1430" y="2236" text-anchor="end" class="t pub">LEWIS SEALS PUBLISHING L3C</text>
   </g>
 </svg>

@@ -4,6 +4,8 @@
 
 **Lewis James Seals Jr. · Chris Johnson (Airwindows)**
 
+*Lewis Seals Publishing L3C · PIXEL DSP · Airwindows Classroom*
+
 *A field manual for parallax foreground sprites, written for humans and for Claude Code*
 
 ---

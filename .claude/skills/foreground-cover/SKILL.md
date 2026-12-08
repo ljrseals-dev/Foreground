@@ -5,10 +5,11 @@ description: Generate or regenerate the FOREGROUND book cover in the PIXEL DSP s
 
 # Skill: FOREGROUND Book Cover (Sticker Series)
 
-Canonical source: `docs/cover/foreground-cover.svg`.
+Canonical source: `docs/cover/foreground-cover.svg` (PNG preview alongside).
 
 ## Series contract (invariant across every variant)
 - Imprint: PIXEL DSP — bottom right, letter-spaced 8px, 21px, #8a969c
+- Publisher line: LEWIS SEALS PUBLISHING L3C — directly under the imprint, right-aligned, 15px/600/+4ls, #6f7b80. Full lockup: `docs/cover/lewis-seals-publishing-logo.svg`
 - Series badge: "AIRWINDOWS CLASSROOM" — top left, pill, 2px stroke
 - Byline: LEWIS JAMES SEALS JR / with CHRIS JOHNSON · AIRWINDOWS
 - Sticker treatment: die-cut white border, 40px, rounded 72px,
@@ -35,7 +36,7 @@ Canonical source: `docs/cover/foreground-cover.svg`.
 - [ ] Centre third of the art field is more than 15% opaque → reject
 - [ ] More than one dominant silhouette → reject
 - [ ] Tree lighter than the field behind it → reject
-- [ ] Badge, imprint, or byline missing or restyled → reject
+- [ ] Badge, imprint, publisher line, or byline missing or restyled → reject
 - [ ] Sticker border under 30px or rotation not -2deg → reject
 - [ ] Any text baked into the art field rather than placed as SVG text → reject
 

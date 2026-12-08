@@ -4,6 +4,8 @@
 
 **Lewis James Seals Jr. · Chris Johnson (Airwindows)**
 
+*Lewis Seals Publishing L3C · PIXEL DSP · Airwindows Classroom*
+
 *A field manual for parallax foreground sprites, written for humans and for Claude Code*
 
 ---
@@ -593,6 +595,8 @@ The plate is deliberately monochrome. Colour in a law diagram is a distraction; 
 This book was written to be read by two kinds of reader: a human deciding where to put a tree, and a model deciding whether to reject one.
 
 The laws were derived from the ParallaxForge V2 development process, where the seven-layer framework was built before anyone wrote down what the sixth and seventh layers were supposed to be. The philosophical frame — that a tool must be able to leave — comes from thirty years of building audio processors that deliberately refuse to announce themselves.
+
+Published by Lewis Seals Publishing L3C under the PIXEL DSP series imprint. The cover and the publisher mark are both SVG and both obey the book: mass at the left edge, the centre left empty.
 
 If there is an argument in here, it is this: the near layer is not a place to put extra art. It is the frame, and a frame that draws attention to itself is no longer a frame.
 
