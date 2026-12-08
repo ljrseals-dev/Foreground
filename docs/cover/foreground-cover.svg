@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="2400" viewBox="0 0 1600 2400">
+  <defs>
+    <clipPath id="art">
+      <rect x="118" y="144" width="1364" height="2116" rx="34"/>
+    </clipPath>
+    <radialGradient id="mist" cx="0.62" cy="0.56" r="0.75">
+      <stop offset="0%" stop-color="#dfe4e6" stop-opacity="0.30"/>
+      <stop offset="45%" stop-color="#9aa6ac" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#14171a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="path" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#c9d2d5" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#c9d2d5" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="vig" cx="0.5" cy="0.5" r="0.78">
+      <stop offset="55%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0.45"/>
+    </radialGradient>
+    <filter id="drop" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="26" stdDeviation="34" flood-color="#000" flood-opacity="0.30"/>
+    </filter>
+    <style>
+      .t   { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
+      .ttl { font-size: 112px; font-weight: 800; letter-spacing: 4px; fill: #dfe4e6; }
+      .sub { font-size: 33px; font-weight: 400; letter-spacing: 2.4px; fill: #a7b3b8; }
+      .epi { font-size: 22px; font-weight: 400; letter-spacing: 3.2px; fill: #6f7b80; font-style: italic; }
+      .byl { font-size: 26px; font-weight: 600; letter-spacing: 2.6px; fill: #cfd7da; }
+      .by2 { font-size: 19px; font-weight: 400; letter-spacing: 2.2px; fill: #8a969c; }
+      .bdg { font-size: 17px; font-weight: 700; letter-spacing: 3.4px; fill: #dfe4e6; }
+      .imp { font-size: 21px; font-weight: 700; letter-spacing: 8px; fill: #8a969c; }
+    </style>
+  </defs>
+
+  <!-- sticker sheet -->
+  <rect width="1600" height="2400" fill="#e8e6e2"/>
+
+  <g transform="rotate(-2 800 1200)">
+    <!-- die-cut white border -->
+    <rect x="78" y="104" width="1444" height="2196" rx="72" fill="#ffffff" filter="url(#drop)"/>
+    <!-- art field -->
+    <rect x="118" y="144" width="1364" height="2116" rx="34" fill="#14171a"/>
+
+    <g clip-path="url(#art)">
+      <!-- open air + mist -->
+      <rect x="118" y="144" width="1364" height="2116" fill="url(#mist)"/>
+      <!-- receding path -->
+      <path d="M760,2260 L900,2260 L840,900 L800,900 Z" fill="url(#path)"/>
+      <!-- distant treeline, low contrast -->
+      <path d="M900,1180 L980,1120 L1040,1170 L1100,1110 L1170,1170 L1240,1120 L1310,1180 L1364,1140 L1364,1260 L900,1260 Z"
+            fill="#2b3236" opacity="0.55"/>
+      <!-- canopy mass, top-left -->
+      <path d="M118,144 L760,144 L740,280 L700,300 L722,400 L660,430 L692,520
+               L618,560 L642,620 L560,600 L500,662 L470,600 L418,642 L400,558
+               L350,602 L330,518 L300,560 L288,478 L250,522 L240,440 L118,440 Z"
+            fill="#0b0d0f"/>
+      <!-- trunk + root flare -->
+      <path d="M300,520 L362,520 L392,2260 L248,2260 Z" fill="#0b0d0f"/>
+      <path d="M248,2260 L176,2260 L286,1980 L392,2260 Z" fill="#0b0d0f"/>
+      <!-- bare branch reaching into the open -->
+      <path d="M362,900 L524,772 L548,818 L392,952 Z" fill="#0b0d0f"/>
+      <path d="M524,772 L612,700 L628,742 L548,818 Z" fill="#0b0d0f"/>
+      <!-- vignette -->
+      <rect x="118" y="144" width="1364" height="2116" fill="url(#vig)"/>
+    </g>
+
+    <!-- series sticker badge, top-left over canopy -->
+    <g>
+      <rect x="176" y="212" width="352" height="52" rx="26" fill="#14171a" opacity="0.72"/>
+      <rect x="176" y="212" width="352" height="52" rx="26" fill="none" stroke="#5c6e52" stroke-width="2"/>
+      <text x="204" y="246" class="t bdg">AIRWINDOWS CLASSROOM</text>
+    </g>
+
+    <!-- title block, upper right, in the open -->
+    <text x="1430" y="560" text-anchor="end" class="t ttl">FOREGROUND</text>
+    <text x="1430" y="628" text-anchor="end" class="t sub">The Design Law of the Near Layer</text>
+    <text x="1430" y="700" text-anchor="end" class="t epi">Frame, don't block.</text>
+
+    <!-- byline, bottom-left -->
+    <text x="176" y="2076" class="t byl">LEWIS JAMES SEALS JR</text>
+    <text x="176" y="2116" class="t by2">with CHRIS JOHNSON · AIRWINDOWS</text>
+
+    <!-- imprint, bottom-right -->
+    <text x="1430" y="2200" text-anchor="end" class="t imp">PIXEL DSP</text>
+  </g>
+</svg>
