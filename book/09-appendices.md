@@ -61,3 +61,26 @@ The laws were derived from the ParallaxForge V2 development process, where the s
 Published by Lewis Seals Publishing L3C under the PIXEL DSP series imprint. The cover and the publisher mark are both SVG and both obey the book: mass at the left edge, the centre left empty.
 
 If there is an argument in here, it is this: the near layer is not a place to put extra art. It is the frame, and a frame that draws attention to itself is no longer a frame.
+
+
+## Appendix E — Index
+
+**Absence condition** — Part One, §9; Part Six, §§21–22; Appendix A  
+**Action corridor** — Part One, §5; Part Four, §§12–13; Part Six, §22; Appendix B  
+**Alpha channel / genuine transparency** — Part One, §5; Part Six, §20; Appendix A  
+**Animation / frame strips** — Part Six, §21  
+**Barrier (F4)** — Part Four, §13  
+**Canopy closure (F1)** — Part Three, §11; Part Four, §13  
+**Cave mouth (F5)** — Part Three, §11; Part Four, §13  
+**Checkerboard trap** — Part One, §5; Part Six, §20  
+**Curtain (F2)** — Part Three, §11; Part Four, §13  
+**Debris storm (F7)** — Part Three, §11; Part Four, §13  
+**Doorway (F3)** — Part Three, §11; Part Four, §13  
+**Frame, don't block** — Part One, §7; Part Four, §13  
+**Grass / lawn (F6)** — Part Three, §11; Part Four, §13  
+**Near layer** — Part One, §§1–3; Appendix B  
+**Removal test** — Part Four, §13; Part Six, §22  
+**Scroll factor** — Part One, §6; Part Six, §§18, 21, 23; Appendix B  
+**Silhouette-first** — Part One, §4; Part Three, §10; Appendix B  
+**Sprite validation** — Part Six, §20; Appendix A  
+**Whip layer** — Part One, §9; Part Three, §11; Part Six, §21; Appendix B
