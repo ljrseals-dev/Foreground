@@ -85,7 +85,7 @@ The SVG plate expresses the law as geometry. These photographic plates express i
 
 ![F2–F7 failure-mode atlas: each pair shows the failed composition on the left and the correction on the right](../docs/images/failure-plates/f2-f7-failure-atlas.jpg)
 
-**Reading the atlas:** F2 Curtain, F3 Doorway, F4 Barrier, F5 Cave Mouth, F6 Lawn, and F7 Debris Storm. Read each pair from left to right: identify the obstruction or false visual promise first, then compare the correction. The individual tests and explanations follow below.
+**Reading the atlas:** F2 Curtain, F3 Doorway, F4 Barrier, F5 Cave Mouth, F6 Lawn, and F7 Debris Storm. Read each pair from left to right: identify the obstruction or false visual promise first, then compare the correction. The individual tests and explanations follow below. **This contact sheet is an overview only; it is not a substitute for seven separately exported diptychs.** F2–F7 individual photographic files remain production deliverables and must not be marked complete until each file exists and is reviewed.
 
 The failure side is not a straw man. Each example is a plausible mistake that can look attractive in an isolated asset preview. It fails when placed over the gameplay scene.
 
@@ -159,6 +159,10 @@ A sprite passes only when B gains depth without making the scene harder to read.
 Use the Chapter 12 region map to name where every opaque mass and every opening sits before generation. The map divides the image into a 3×3 grid and marks the central Action Corridor. Record the anchor, opening pattern, and expected transparent coverage.
 
 The acceptance test is not simply a percentage. At least 80% of the action corridor must remain transparent, and that transparent area must be contiguous and centred. Two disconnected transparent strips do not satisfy the law. Check the rendered composite, not just the isolated PNG.
+
+![80/20 action-corridor coverage diagram](../docs/80-20-corridor.svg)
+
+The diagram is a measurement aid: the green central opening represents the contiguous transparent region, while the dark edge bands represent permitted near-layer mass. It is not a replacement for measuring the actual alpha channel against the scene.
 
 ### Type 7 Whip: the correct single-element plate
 
