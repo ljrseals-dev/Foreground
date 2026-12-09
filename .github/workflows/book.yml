@@ -9,7 +9,7 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install numpy pillow
       - run: python tests/run_tests.py
-      - run: sudo apt-get install -y pandoc && ./tools/build.sh
+      - run: sudo apt-get install -y pandoc && bash tools/build.sh
       - uses: actions/upload-artifact@v4
         with:
           name: foreground-book

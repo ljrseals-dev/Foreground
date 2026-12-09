@@ -35,8 +35,9 @@ Built from the ParallaxForge V2 seven-layer framework. The book is short on purp
 book/                      manuscript (front matter, preface, Parts 1-7, appendices)
 docs/cover/                foreground-cover.svg (source) + .png (preview); lewis-seals-publishing-logo.svg + .png
 docs/foreground-sprite-plate.svg   six-type diagram: checkerboard = alpha, red dashes = corridor
+docs/80-20-corridor.svg             contiguous action-corridor coverage diagram
 docs/images/plates/        Plates 1-8, photographic
-docs/images/failure-plates/ failure-mode diptychs (F1 so far)
+docs/images/failure-plates/ F1 diptych + F2–F7 overview atlas (individual F2–F7 pending)
 docs/image-prompts.md      Gemini/Imagen kit: style block, plates, failure plates, sprite extraction
 .claude/skills/            foreground-sprite-design and foreground-cover skills for Claude Code
 tools/                     validate_sprite.py, silhouette_to_alpha.py, build.sh
@@ -66,14 +67,14 @@ The validator implements opaque-canvas, painted-checkerboard, corridor-coverage/
 
 ## Status
 
-Done: manuscript Parts 1-7 and appendices, cover SVG, sprite plate SVG, Plates 1-8, failure plate F1, both skills, validator and converter.
+Done: manuscript Parts 1-7 and appendices, cover SVG, sprite plate SVG, 80/20 corridor diagram, Plates 1–8, F1 diptych, F2–F7 overview atlas, both skills, validator and converter.
 
 Still to do (tracked in `docs/image-prompts.md`):
 
-- Failure plates F2-F7 (curtain, doorway, barrier, cave mouth, lawn, debris storm)
+- Individual F2–F7 failure-plate exports (the combined atlas is an overview only)
 - Whip plate, Law 3 motion-blur plate, photographic region map
 - Chapter 21 frame-strip illustrations
-- Worked end-to-end scene build, the scroll-factor math written out, and an index
+- Photographic sibling composite, Chapter 21 frame strips, and three additional photographic plates (whip, scroll-factor motion, region map)
 - Track B sprite extractions for all seven types
 
 ## Publisher

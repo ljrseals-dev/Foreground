@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#e8edf0"/>
+<text x="600" y="54" font-family="sans-serif" font-size="30" text-anchor="middle" fill="#263238">Action corridor: contiguous 80% clear target</text>
+<rect x="110" y="105" width="980" height="455" rx="8" fill="#263238"/>
+<rect x="208" y="151" width="784" height="364" rx="4" fill="#dcefe5"/>
+<rect x="208" y="151" width="784" height="364" rx="4" fill="none" stroke="#2e7d55" stroke-width="5" stroke-dasharray="14 10"/>
+<text x="600" y="295" font-family="sans-serif" font-size="42" font-weight="bold" text-anchor="middle" fill="#1f5139">CENTRAL CLEAR REGION</text>
+<text x="600" y="348" font-family="sans-serif" font-size="28" text-anchor="middle" fill="#1f5139">contiguous + centred</text>
+<text x="600" y="400" font-family="sans-serif" font-size="24" text-anchor="middle" fill="#1f5139">≥ 80% of action corridor transparent</text>
+<text x="600" y="137" font-family="sans-serif" font-size="18" text-anchor="middle" fill="#ffffff">Permitted edge mass</text>
+<text x="600" y="542" font-family="sans-serif" font-size="18" text-anchor="middle" fill="#ffffff">Permitted edge mass</text>
+<text x="600" y="620" font-family="sans-serif" font-size="20" text-anchor="middle" fill="#263238">Illustrative geometry only — measure the actual sprite alpha in the marked corridor.</text>
+</svg>

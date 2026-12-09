@@ -14,8 +14,12 @@ Both tracks share one Global Style Block so the set reads as one book.
 | Plates 1–8 | generated | `docs/images/plates/` |
 | Cover art (photographic alt.) | generated | `docs/images/cover-art.jpg` |
 | F1 canopy closure | generated | `docs/images/failure-plates/f1-canopy-closure.jpg` |
-| F2–F7 failure plates | **to do** | prompts below |
+| F2–F7 combined atlas | generated | `docs/images/failure-plates/f2-f7-failure-atlas.jpg` (overview only) |
+| F2–F7 individual diptychs | **to do** | prompts below |
 | Whip (correct), Law 3 motion plate, region-map photo | **to do** | prompts below |
+| 80/20 corridor diagram | source added | `docs/80-20-corridor.svg` |
+| Chapter 21 sway/whip frame strips | **to do** | frame-strip brief below |
+| Six-plate photographic composite | **to do** | composite brief below |
 | Track B sprite extractions (all seven types) | **to do** | template below |
 
 ## 1. The Global Style Block
@@ -316,3 +320,33 @@ python tools/validate_sprite.py sprite-tree.png --corridor 0.2,0.25,0.6,0.6
 - **Detail creep.** Keep "reads as a single mass, not individual leaves" in the prompt and reject anything that ignores it. That rejection is Law One.
 - **Resolution.** Generate at the largest size available, then upscale once with a mild sharpener. Do not let the generator upscale: it invents detail, which is exactly the failure the book is against.
 - **The attention report.** Before accepting a plate, write: "This image will draw the eye to ___ and hold it there." If the blank is not the frame edge, regenerate.
+
+
+## 7. Additional production plates and animation strips
+
+The combined F2–F7 atlas is a review overview only. Export each failure mode as its own 16:9 diptych file; do not crop all six pairs out of a single low-resolution contact sheet. Every diptych uses the Global Style Block above verbatim, identical scene/camera/light on both sides, and changes only the foreground mass.
+
+**Required individual files**
+
+- `f2-curtain.jpg`
+- `f3-doorway.jpg`
+- `f4-barrier.jpg`
+- `f5-cave-mouth.jpg`
+- `f6-lawn.jpg`
+- `f7-debris-storm.jpg`
+
+The F2–F7 scene descriptions in Section 3 are the approved subject prompts. Do not simplify away their failure/correction contrast. F1 already has its own file.
+
+**Six-plate photographic composite — photographic sibling of the SVG plate**
+
+Use six separate photographic scene crops in one consistent wide contact sheet, one per anchored type (tree, hanging foliage, broken arch, fence, rock, grass). Each crop must show the type integrated into a muted, misty game-like scene, not a cut-out sprite on a checkerboard. Keep the scale and tonal treatment consistent. The existing SVG remains the geometric reference; this composite is its photographic companion, not a replacement.
+
+**Chapter 21 sway strip**
+
+Generate a 2–4 frame horizontal strip of the same foreground canopy. Keep trunk, anchor, camera, lighting, background, and silhouette footprint fixed. Only the outer canopy tips move slightly between frames; total displacement stays below 2% of sprite width. The first and final frames must loop without a visible pop. No labels or frame numbers inside the art.
+
+**Chapter 21 whip crossing strip**
+
+Generate a short non-looping horizontal strip showing one small leaf entering, crossing the upper-right region, and leaving the frame. Keep the background and camera fixed. The final frame contains no leaf. The leaf remains under 10% of the frame and is the only moving object. No labels or frame numbers inside the art.
+
+All generated strips must also be exported as individual numbered frames. The contact strip is for review; the numbered frames are the engine inputs.
