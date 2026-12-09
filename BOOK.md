@@ -369,7 +369,7 @@ The SVG plate expresses the law as geometry. These photographic plates express i
 
 ![F2–F7 failure-mode atlas: each pair shows the failed composition on the left and the correction on the right](docs/images/failure-plates/f2-f7-failure-atlas.jpg)
 
-**Reading the atlas:** F2 Curtain, F3 Doorway, F4 Barrier, F5 Cave Mouth, F6 Lawn, and F7 Debris Storm. Read each pair from left to right: identify the obstruction or false visual promise first, then compare the correction. The individual tests and explanations follow below.
+**Reading the atlas:** F2 Curtain, F3 Doorway, F4 Barrier, F5 Cave Mouth, F6 Lawn, and F7 Debris Storm. Read each pair from left to right: identify the obstruction or false visual promise first, then compare the correction. The individual tests and explanations follow below. **This contact sheet is an overview only; it is not a substitute for seven separately exported diptychs.** F2–F7 individual photographic files remain production deliverables and must not be marked complete until each file exists and is reviewed.
 
 The failure side is not a straw man. Each example is a plausible mistake that can look attractive in an isolated asset preview. It fails when placed over the gameplay scene.
 
@@ -443,6 +443,10 @@ A sprite passes only when B gains depth without making the scene harder to read.
 Use the Chapter 12 region map to name where every opaque mass and every opening sits before generation. The map divides the image into a 3×3 grid and marks the central Action Corridor. Record the anchor, opening pattern, and expected transparent coverage.
 
 The acceptance test is not simply a percentage. At least 80% of the action corridor must remain transparent, and that transparent area must be contiguous and centred. Two disconnected transparent strips do not satisfy the law. Check the rendered composite, not just the isolated PNG.
+
+![80/20 action-corridor coverage diagram](docs/80-20-corridor.svg)
+
+The diagram is a measurement aid: the green central opening represents the contiguous transparent region, while the dark edge bands represent permitted near-layer mass. It is not a replacement for measuring the actual alpha channel against the scene.
 
 ### Type 7 Whip: the correct single-element plate
 
@@ -601,7 +605,54 @@ The whip layer should have no loop at all. Elements cross, and then they're gone
 
 **Frame counts.** Near foreground: 2–4 frames, looped, is plenty. Nobody has ever complained that a foreground tree swayed in only three frames. Whip: as many frames as it takes to cross, no more.
 
+**Minimum frame-strip deliverables.** Build two strips against the same locked camera and background:
+
+- **Sway strip:** 2–4 frames of one canopy or grass tuft. Keep the anchor and silhouette footprint fixed; move only the outer tips. The first and last frames must join without a visible pop. The motion stays below 2% of sprite width.
+- **Whip strip:** a single leaf crossing the upper-right region. Show the approach, crossing, and exit; use only as many frames as needed for a readable crossing. The final frame contains no leaf. Do not tile the strip into a loop.
+
+For each strip, include a contact sheet and the individual numbered frames. Label frame order outside the artwork in the documentation, not inside the rendered image. Keep the scene, lighting, camera, and background identical across frames so the motion can be judged independently.
+
 **The absence condition again.** Every animated foreground element must still have one. An element that sways forever in the same place is furniture that happens to move.
+
+## 22. Worked Scene Build — From Empty Plane to Accepted Foreground
+
+This is the production sequence for one complete scene. It is deliberately ordered so the foreground cannot hide a weak gameplay composition.
+
+1. **Lock the gameplay plane.** Choose the target resolution and camera bounds. Place terrain, collision, player start, hazards, and the complete jump route. Save a screenshot before adding any parallax foreground.
+2. **Draw the action corridor.** Mark the player envelope, jump arc, landing zone, and route continuation. Use the same corridor coordinates for every comparison render.
+3. **Build the distant stack.** Add sky, far background, mid background, and near background. Keep their values muted and their scroll factors below 1.0. Render and save this as Scene A.
+4. **Run the no-foreground review.** A reviewer must be able to identify the player, route, hazards, and landing zone. If not, repair the gameplay plane or background; do not add a foreground asset.
+5. **Select one foreground type.** Record its anchor, opening pattern, scroll factor, absence condition, and attention report before generation. Generate a silhouette-first asset and validate genuine alpha.
+6. **Composite one element.** Add it at its intended scroll factor. Render Scene B from the exact same camera and frame as Scene A. Do not adjust exposure, contrast, actor placement, or background between A and B.
+7. **Measure the corridor.** Compute opaque coverage inside the marked corridor and verify at least 80% transparency. Confirm that the transparent region is contiguous and centred; a passing percentage with a broken central opening is still a failure.
+8. **Run the removal test.** Compare A and B at native size and 25% scale. B must feel deeper while preserving or improving readability. If A is clearer and B adds no meaningful depth, remove the asset.
+9. **Add motion only after the still passes.** Test 2–4 sway frames or a one-time whip crossing. Keep the camera and distant background fixed while checking relative movement.
+10. **Record the result.** Store the source image, RGBA export, validation output, scene A/B screenshots, corridor measurement, and reviewer decision together. Mark every unrun engine test as NOT RUN.
+
+The scene is accepted only when its evidence bundle can reproduce the decision. A beautiful isolated sprite is not acceptance evidence.
+
+## 23. Scroll-Factor Math — Relative Motion Made Explicit
+
+Let camera displacement be \\(\\Delta x_c\\), and let a layer's scroll factor be \\(s\\). The layer's screen displacement is:
+
+\\[
+\\Delta x_l = s \\cdot \\Delta x_c
+\\]
+
+Relative to the gameplay plane, whose factor is 1.0:
+
+\\[
+\\Delta x_{relative} = (s - 1) \\cdot \\Delta x_c
+\\]
+
+For a camera move of 100 pixels:
+
+- Gameplay plane, \\(s=1.00\\): 100 px of layer movement.
+- Near foreground, \\(s=1.25\\): 125 px; 25 px of relative lead.
+- Fast foreground, \\(s=1.50\\): 150 px; 50 px of relative lead.
+- Whip layer, \\(s=2.00\\): 200 px; 100 px of relative lead.
+
+The sign depends on the engine's coordinate convention; the magnitude is the important comparison. A factor of 1.25 does not mean “25% larger” or “25% closer” in a physical measurement. It means the layer moves 25% farther than the gameplay plane for the same camera displacement. Treat the factor as a visual contract, then validate the resulting motion in the target engine.
 
 
 # Part Seven — The Work
@@ -700,5 +751,28 @@ The laws were derived from the ParallaxForge V2 development process, where the s
 Published by Lewis Seals Publishing L3C under the PIXEL DSP series imprint. The cover and the publisher mark are both SVG and both obey the book: mass at the left edge, the centre left empty.
 
 If there is an argument in here, it is this: the near layer is not a place to put extra art. It is the frame, and a frame that draws attention to itself is no longer a frame.
+
+
+## Appendix E — Index
+
+**Absence condition** — Part One, §9; Part Six, §§21–22; Appendix A  
+**Action corridor** — Part One, §5; Part Four, §§12–13; Part Six, §22; Appendix B  
+**Alpha channel / genuine transparency** — Part One, §5; Part Six, §20; Appendix A  
+**Animation / frame strips** — Part Six, §21  
+**Barrier (F4)** — Part Four, §13  
+**Canopy closure (F1)** — Part Three, §11; Part Four, §13  
+**Cave mouth (F5)** — Part Three, §11; Part Four, §13  
+**Checkerboard trap** — Part One, §5; Part Six, §20  
+**Curtain (F2)** — Part Three, §11; Part Four, §13  
+**Debris storm (F7)** — Part Three, §11; Part Four, §13  
+**Doorway (F3)** — Part Three, §11; Part Four, §13  
+**Frame, don't block** — Part One, §7; Part Four, §13  
+**Grass / lawn (F6)** — Part Three, §11; Part Four, §13  
+**Near layer** — Part One, §§1–3; Appendix B  
+**Removal test** — Part Four, §13; Part Six, §22  
+**Scroll factor** — Part One, §6; Part Six, §§18, 21, 23; Appendix B  
+**Silhouette-first** — Part One, §4; Part Three, §10; Appendix B  
+**Sprite validation** — Part Six, §20; Appendix A  
+**Whip layer** — Part One, §9; Part Three, §11; Part Six, §21; Appendix B
 
 
